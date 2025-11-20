@@ -1,21 +1,40 @@
 # Table of Contents
 
+
 <h2>General</h2>
-  <summary><b>[[Home]]</b></summary>
-  
-  *   [Introducing EduSense:
-Guiding AI Use in Education](#introducing-edusense)
-      *   [Subsection 1](#general-information-subsection-1)
-      *   [Subsection 2](#general-information-subsection-2)
-  *   [Another Info Page](Another-Info-Page)
-</details>
+ <h3><details>
+   <summary><b>[[EduSense Wiki Home|home]]</b></summary>
+   
+   *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense)
+   *   [The Problem](#the-problem)
+   *   [The Solution: EduSense](#the-solution-edusense)
+   *   [For Students](#for-students)
+   *   [For Educators](#for-educators)
+ </details></h3>
 
-*   [Other Page](Other-Page)
+ <h3><details>
+   <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>
+   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+
+ <h3><details>
+   <summary><b>[[How to log in | How-to-log-in]]</b></summary>
+   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+
+ <h3><details>
+   <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>
+   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
 
 
 
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki">EduSense Wiki Home.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-register-your-account">How to register your account.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in">How to log in.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-upload-a-file">How to upload a file.</a></h3>
 <h2>Students</h2>
