@@ -5,7 +5,7 @@
  <h3><details>
    <summary><b>[[EduSense Wiki Home|home]]</b></summary>
 
-   *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense)
+   *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense-guiding-ai-use-in-education)
    *   [The Problem](#the-problem)
    *   [The Solution: EduSense](#the-solution-edusense)
    *   [For Students](#for-students)
