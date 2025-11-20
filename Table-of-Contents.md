@@ -14,5 +14,5 @@
 <h3><a href="{{ site.baseurl }}/functionalities/viewstudentlog">How to view a student's conversation with the AI.</a></h3>
 <h3><a href="{{ site.baseurl }}/functionalities/viewanalytics">How to utilize the analytics page.</a></h3>
 <h2>Other</h2>
-<h3><a href="{{ site.baseurl }}/glossary/">Glossary</a></h3>
+<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/Glossary">Glossary</a></h3>
 <h3><a href="{{ site.baseurl }}/references/">References</a></h3>
