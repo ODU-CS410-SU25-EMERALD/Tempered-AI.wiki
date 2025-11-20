@@ -1,5 +1,3 @@
-# References
-
 Farhan, Hind N. “The Impact of AI-Powered Writing Tools on Students’ Writing Performance: A Content Analysis and Future
 Prospects.” ResearchGate, 1 Mar. 2025, www.researchgate.net/publication/389458566_The_Impact_of_AI-
 Powered_Writing_Tools_on_Students.
