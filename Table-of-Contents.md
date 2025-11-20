@@ -3,7 +3,7 @@
 
 <h2>General</h2>
  <h3><details>
-   <summary><b>[[EduSense Wiki Home|home]]</b></summary>
+   <summary><b>[[EduSense Wiki Home|Home]]</b></summary>
 
    *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense-guiding-ai-use-in-education)
    *   [The Problem](#the-problem)
