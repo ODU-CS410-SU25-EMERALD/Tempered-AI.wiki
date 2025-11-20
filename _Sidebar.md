@@ -1,6 +1,7 @@
 # Table of Contents
 
 <h2>General</h2>
+<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki">EduSense Wiki Home.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-register-your-account">How to register your account.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in">How to log in.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-upload-a-file">How to upload a file.</a></h3>
