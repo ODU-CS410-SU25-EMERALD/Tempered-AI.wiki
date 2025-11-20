@@ -1,6 +1,19 @@
 # Table of Contents
 
 <h2>General</h2>
+  <summary><b>[[Home]]</b></summary>
+  
+  *   [Introducing EduSense:
+Guiding AI Use in Education](#introducing-edusense)
+      *   [Subsection 1](#general-information-subsection-1)
+      *   [Subsection 2](#general-information-subsection-2)
+  *   [Another Info Page](Another-Info-Page)
+</details>
+
+*   [Other Page](Other-Page)
+
+
+
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki">EduSense Wiki Home.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-register-your-account">How to register your account.</a></h3>
 <h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in">How to log in.</a></h3>
