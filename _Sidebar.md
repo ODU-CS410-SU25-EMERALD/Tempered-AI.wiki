@@ -4,7 +4,6 @@
 <h2>General</h2>
  <h3><details>
    <summary><b>[[EduSense Wiki Home|home]]</b></summary>
-   
    *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense)
    *   [The Problem](#the-problem)
    *   [The Solution: EduSense](#the-solution-edusense)
@@ -13,39 +12,73 @@
  </details></h3>
 
  <h3><details>
-   <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>
-   
+   <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>  
    *   [Section 1](#section-1)
        *   [Section 1.1](#section-1.1)
  </details></h3>
 
  <h3><details>
-   <summary><b>[[How to log in | How-to-log-in]]</b></summary>
-   
+   <summary><b>[[How to log in | How-to-log-in]]</b></summary>   
    *   [Section 1](#section-1)
        *   [Section 1.1](#section-1.1)
  </details></h3>
 
  <h3><details>
-   <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>
-   
+   <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>   
    *   [Section 1](#section-1)
        *   [Section 1.1](#section-1.1)
  </details></h3>
 
 
-
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in">How to log in.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-upload-a-file">How to upload a file.</a></h3>
 <h2>Students</h2>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-select-an-assignment-to-work-on">How to select an assignment to work on.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-interact-with-the-AI">How to interact with the AI.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-load-a-prior-conversation-with-the-AI">How to load a prior conversation with the AI.</a></h3>
+ <h3><details>
+   <summary><b>[[How to select an assignment to work on | How-to-select-an-assignment-to-work-on]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+ <h3><details>
+   <summary><b>[[How to interact with the AI | How-to-interact-with-the-AI]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+<h3><details>
+    <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+
+
 <h2>Educators</h2>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-register-a-course">How to register a course.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-create-an-assignment:">How to create an assignment.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-view-a-student's-conversation-with-the-AI">How to view a student's conversation with the AI.</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-utilize-the-analytics-page">How to utilize the analytics page.</a></h3>
+ <h3><details>
+   <summary><b>[[How to register a course | How-to-register-a-course]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+ <h3><details>
+   <summary><b>[[How to create an assignment | How-to-create-an-assignment]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+ <h3><details>
+   <summary><b>[[How to view a student's conversation with the AI | How-to-view-a-student's-conversation-with-the-AI]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+ <h3><details>
+   <summary><b>[[How to utilize the analytics page | How-to-utilize-the-analytics-page]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+
+
 <h2>Other</h2>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/Glossary">Glossary</a></h3>
-<h3><a href="https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/References">References</a></h3>
+ <h3><details>
+   <summary><b>[[Glossary | Glossary]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
+ <h3><details>
+   <summary><b>[[References | References]]</b></summary>   
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
+ </details></h3>
