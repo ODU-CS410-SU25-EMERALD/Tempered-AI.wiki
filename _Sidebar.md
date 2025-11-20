@@ -117,5 +117,5 @@
  <h3><details>
    <summary><b>[[References | References]]</b></summary>   
 
-   *   [Reference](#References)
+   *   [References](#References)
  </details></h3>
