@@ -86,8 +86,13 @@
  <h3><details>
    <summary><b>[[Glossary | Glossary]]</b></summary>   
 
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
+   *   [Artificial Intelligence (AI)](#artificial-intelligence-ai)
+   *   [Canvas LMS](#canvas-lms)
+   *   [Challenge Mode](#challenge-mode)
+   *   [Guided prompts](#guided-prompts)
+   *   [Large Language Model (LLM)](#large-language-model-llm)
+   *   [MFCD (Modified Functionality Component Diagram)](#mfcd-modified-functionality-component-diagram)
+   *   [Usage Tracking](#Usage-tracking)
  </details></h3>
  <h3><details>
    <summary><b>[[References | References]]</b></summary>   
