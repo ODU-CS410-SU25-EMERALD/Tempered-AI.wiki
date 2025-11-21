@@ -12,9 +12,9 @@ Describes how an Educator creates a new course in EduSense.
 2. On the left sidebar, open the **Course Management** section. 
 3. Click **Create New Course**.
 4. Enter the required course information:
-   - **Course Name**
-   - **Course Code*
-   - **Semester / Term Year**
+- **Course Name**
+- **Course Code**
+- **Semester / Term Year**
 5. Select who can see the course:
    - **Hide for now**
    - **Open to Students to view**
