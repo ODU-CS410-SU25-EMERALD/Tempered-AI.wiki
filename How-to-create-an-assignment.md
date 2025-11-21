@@ -12,9 +12,9 @@ Explains how an educator creates a new assignment inside a course.
 2. On the left sidebar, select the course you would like to add an assignment to.
 3. Click **Create New Assignment**
 4. Enter the assignment details:
-- Assignment Title
-- Description + Instructions
-- Add a Due Date
+-**Assignment Title**
+- **Description + Instructions**
+- **Add a Due Date**
 5. Set **AI usage settings** for assignment
 - Limit how much AI students can use on assignment
 - Allow or restrict AI features
