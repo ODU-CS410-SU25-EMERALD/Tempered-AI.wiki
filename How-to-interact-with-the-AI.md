@@ -14,3 +14,24 @@ Explains how students interact with the EduSense AI assistant after selecting an
 1. After selecting an assignment, there is a text entry box at the bottom of the page. Enter prompt in box.
 2. Press enter or click the send button to submit prompt to LLM
 3. After prompt is sent, assignment context will be added to the prompt to ensure responses are  context-aware.
+
+#Interpreting the Response
+
+1. The LLM will respond with personalized, context-aware responses.
+2. Responses may contain questions, guided prompts, and suggestions.
+3. If the response seems unrelated, ensure the correct assignment is selected.
+
+# Using Follow Up Questions
+
+Students can use follow up questions to get further guidance or clarification from the LLM. Example follow ups:
+"Rewrite the response in simpler terms"
+"Explain step 2 in more detail"
+
+The LLM maintains the context from the assignment for all prompts.
+
+
+# Tips for Effective AI Interaction
+
+1. Be specific with what part of the assignment you are asking about.
+2. Only ask one question at a time.
+3. Use follow up questions to get further guidance
