@@ -3,11 +3,11 @@ Author: H. Gill
 # Purpose of this page
 Shows how to log into EduSense.
 
-## Before You Begin
+# Before You Begin
 1. You need an EduSense account.
 2. Have your ODU email and password ready.
 
-## How to log in
+# How to log in
 
 1. Go to the EduSense login page.
 2. Choose **Student Login** or **Teacher Login**.
@@ -15,7 +15,7 @@ Shows how to log into EduSense.
 4. Type in your **Password**.
 5. Click **Log In**
 
-## Once you Login
+# Once you Login
 - Students will be redirected to the **Student Dashboard**.
 - Teachers will be redirected to the **Instructor Dashboard**.
 
