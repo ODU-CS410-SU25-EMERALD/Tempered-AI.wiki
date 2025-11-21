@@ -20,7 +20,7 @@ Explains how new users create an EduSense account.
 
 # After Registration
 - New users will be automatically redirected to their **dashboard**
-- Students will be able to view their enrolled courses/
+- Students will be able to view their enrolled courses.
 - Educations can begin registering courses and creating assignments.
 
 # Having Trouble? 
