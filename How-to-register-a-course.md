@@ -7,7 +7,7 @@ Describes how an Educator creates a new course in EduSense.
 1. Make sure you (Educator) are logged in to your account.
 2. Make sure you (Educator) have an active instructor account.
 
-# How to register a course
+# How to Register a Course
 1. Log in to EduSense using your instructor login.
 2. On the left sidebar, open the **Course Management** section. 
 3. Click **Create New Course**.
