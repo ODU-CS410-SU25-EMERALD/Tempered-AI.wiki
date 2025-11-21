@@ -12,4 +12,6 @@ Describes the steps for a student to vies an assignment. Screenshots will be add
 4. Next to the course dropdown, select the assignments dropdown.
 5. Select the assignment desired.
 
-# 
+# What selecting an assignment does
+
+When an assignment is selected, the assignment instructions and documentation is automatically sent to the LLM with the prompt to ensure context-aware responses. 
