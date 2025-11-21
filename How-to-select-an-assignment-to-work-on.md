@@ -2,7 +2,7 @@
 
 # Purpose of this page
 
-Describes the steps for a student to vies an assignment. Screenshots will be added when GUI is finalized.
+Describes the steps for a student to view an assignment. Screenshots will be added when GUI is finalized.
 
 # Navigating to the student dashboard
 
