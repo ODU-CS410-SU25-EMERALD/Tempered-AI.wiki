@@ -1,38 +1,29 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
-volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
-dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
-litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
-diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
-ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.
+Author: H. Gill
+# Purpose of this Page
+Explains how new users create an EduSense account. 
+# Steps to register your account
 
-Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
-egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
-neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
-fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
-molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
-bibendum, vel congue leo egestas.
+1. Go to the EduSense login page
+2. Click **Create an Account** 
+3. Choose the user type: **Student** or **Teacher**
+4. Enter the required information:
+   - **Full name**
+   - **ODU email address**
+   - **Password** and **Confirm Password**
+6. Click **Create Account**
 
-Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
-amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
-molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
-interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
-lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
-in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
-est.
+# Email Verification
 
-Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
-Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
-non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
-eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
-quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
-ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
-placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
-convallis.
+1. Check your ODU email for a verification prompt
+2. Select **Verify Email** inside the message
+3. Once you verify, return to the login page and sign in
 
-Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
-malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
-gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
-libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
-sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
-libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
-vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+# After Registration
+- New users will be automatically redirected to their **dashboard**
+- Students will be able to view their enrolled courses/
+- Educations can begin registering courses and creating assignments.
+
+# Having Trouble? 
+- If you do not receive a verification email, make sure you check your **spam/junk folder**
+- If your verification link expires, click **Resend Verification Email** on Login Page
+ 
