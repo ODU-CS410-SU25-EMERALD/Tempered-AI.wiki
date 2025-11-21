@@ -1,5 +1,5 @@
 # Table of Contents
-
+**Authors:** Christian Biehn
 
 <h2>General</h2>
  <h3><details>
