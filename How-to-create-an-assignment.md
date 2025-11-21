@@ -9,20 +9,26 @@ Explains how an educator creates a new assignment inside a course.
 
 # How to create an assignment
 1. Log into EduSense and open your Instructor Dashboard
+
 2. On the left sidebar, select the course you would like to add an assignment to.
+
 3. Click **Create New Assignment**
+
 4. Enter the assignment details:
--**Assignment Title**
+- **Assignment Title**
 - **Description + Instructions**
 - **Add a Due Date**
-5. Set **AI usage settings** for assignment
-- Limit how much AI students can use on assignment
+
+5. Set **AI Usage** for assignment
+- Limit how much AI students can use on the assignment
 - Allow or restrict AI features
 - Enable AI guidance only
-7. Set how the assignment will appear to students:
-- Visible to students
-- Draft Mode 
-8. Click **Save Assignment**
+
+6. Set how the assignment will appear to students:
+- **Visible to students*
+- **Draft Mode** 
+
+7. Click **Save Assignment**
 
 # Need Help?
 - If the assignment does not show up, refresh the page.
