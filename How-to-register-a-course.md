@@ -16,8 +16,8 @@ Describes how an Educator creates a new course in EduSense.
 - **Course Code**
 - **Semester / Term Year**
 5. Select who can see the course:
-   - **Hide for now**
-   - **Open to Students to view**
+- **Hide for now**
+- **Open to Students to view**
 6. Click **Save Course**
 7. After you have saved, you will be redirected back to the **Course Dashboard**. Here, you can begin adding assignments.
 
