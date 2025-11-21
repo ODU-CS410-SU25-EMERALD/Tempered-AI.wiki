@@ -25,7 +25,7 @@ Explains how an educator creates a new assignment inside a course.
 - Enable AI guidance only
 
 6. Set how the assignment will appear to students:
-- **Visible to students*
+- **Visible to students**
 - **Draft Mode** 
 
 7. Click **Save Assignment**
