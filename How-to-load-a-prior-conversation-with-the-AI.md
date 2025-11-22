@@ -1,4 +1,4 @@
-**Author:** C. Donahue
+**Author:** C. Donahue, Christian Biehn
 
 # Purpose
 
@@ -11,6 +11,15 @@ Explains how students can access past conversations with the LLM. <br>
 2. Student must have at least one prior conversation
 
 # Accessing Past Conversations
+<table align="right" width="620">
+  <tr>
+    <td style="text-align: left;">
+      <img src="https://github.com/user-attachments/assets/8c79b09f-23b1-41c6-a689-646c44ccd2eb" alt="Image 1" width="607" height="269";">
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Selecting a Prior Conversation</p>
+    </td>
+  </tr>
+</table>
+
 
 1. Locate the conversation history panel on the left side of the screen.
 2. Select the desired conversation.
