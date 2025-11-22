@@ -6,7 +6,7 @@ Explains how new users create an EduSense account.
 
 1. Go to the EduSense login page
 2. Click **Create an Account** 
-3. Choose the user type: 
+3. Choose the user type: <br>
 **Student** or **Teacher**
 4. Enter the required information:
 - **Full name**
