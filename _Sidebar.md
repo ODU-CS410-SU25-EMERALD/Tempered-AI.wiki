@@ -25,10 +25,11 @@
  <h3><details>
    <summary><b>[[How to log in | How-to-log-in]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-log-in#purpose-of-this-page)
+   *   [Before You Begin](How-to-log-in#before-you-begin)
+   *   [How to Login](How-to-log-in#how-to-login)
+   *   [Once you Login](How-to-log-in#once-you-login)
+   *   [Need Help?](How-to-log-in#need-help)
  </details></h3>
 
  <h3><details>
@@ -45,10 +46,9 @@
  <h3><details>
    <summary><b>[[How to select an assignment to work on | How-to-select-an-assignment-to-work-on]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-select-an-assignment-to-work-on#purpose-of-this-page)
+   *   [Navigating to the student dashboard](How-to-select-an-assignment-to-work-on#navigating-to-the-student-dashboard)
+   *   [What selecting an assignment does](How-to-select-an-assignment-to-work-on#what-selecting-an-assignment-does)
  </details></h3>
  <h3><details>
    <summary><b>[[How to interact with the AI | How-to-interact-with-the-AI]]</b></summary>   
