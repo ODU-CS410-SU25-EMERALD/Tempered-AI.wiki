@@ -1,4 +1,4 @@
-Author: H. Gill, Christian Biehn
+**Authors:** H. Gill, Christian Biehn
 # Purpose of this Page
 Explains how new users create an EduSense account. 
  <br> 
