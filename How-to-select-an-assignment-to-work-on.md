@@ -2,7 +2,8 @@
 
 # Purpose of this page
 
-Describes the steps for a student to view an assignment. **Screenshots need to be updated when GUI is finalized.**
+Describes the steps for a student to view an assignment. <br> 
+**Screenshots will be updated when GUI is finalized.**
 
 # Navigating to the student dashboard
 1. Log into EduSense (see wiki [[How to log in | How-to-log-in]]). You will be redirected to the student dashboard. 
