@@ -6,14 +6,13 @@ Explains how new users create an EduSense account.
 
 1. Go to the EduSense login page
 2. Click **Create an Account** 
-3. Choose the user type: **Student** or **Teacher**
+3. Choose the user type: 
+**Student** or **Teacher**
 4. Enter the required information:
 - **Full name**
 - **ODU email address**
 - **Password** and **Confirm Password**
 6. Click **Create Account**
-<br>
-<br>
 
 # Email Verification
 
