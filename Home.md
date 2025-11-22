@@ -1,6 +1,16 @@
+<table align="right" width="620">
+  <tr>
+    <td style="text-align: left;">
+      <img src="https://github.com/user-attachments/assets/e3764ecf-ed1c-4860-ae00-ec533c8d91b5" alt="Image 1" width="205" height="205";">
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;"></p>
+    </td>
+  </tr>
+</table>
+
 **Author(s):** Christian Biehn
 
 # Introducing EduSense: Guiding AI Use in Education
+
 EduSense is a web application designed to **govern and guide the use of Artificial Intelligence (AI)**, specifically Large Language Models (LLMs), within an educational environment.
 
 # The Problem
