@@ -1,7 +1,8 @@
-Author: H. Gill
+Author: H. Gill, Christian Biehn
 # Purpose of this Page
 Explains how new users create an EduSense account. 
 # Steps to register your account
+<img width="607" height="269" align="right" alt="image" src="https://github.com/user-attachments/assets/6ef74fbc-6f3f-4c2a-9d18-e851f2c786ff" />
 
 1. Go to the EduSense login page
 2. Click **Create an Account** 
@@ -11,6 +12,8 @@ Explains how new users create an EduSense account.
 - **ODU email address**
 - **Password** and **Confirm Password**
 6. Click **Create Account**
+<br>
+<br>
 
 # Email Verification
 
