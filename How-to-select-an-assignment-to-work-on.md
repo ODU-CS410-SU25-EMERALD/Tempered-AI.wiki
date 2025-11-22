@@ -5,7 +5,7 @@
 Describes the steps for a student to view an assignment. Screenshots will be added when GUI is finalized.
 
 # Navigating to the student dashboard
-1. Log into EduSense (see wiki How to Log In). You will be redirected to the student dashboard. 
+1. Log into EduSense (see wiki [[How to log in | How-to-log-in]]). You will be redirected to the student dashboard. 
 2. On the top of the page, there is a Course dropdown. Select this dropdown 
 3. Select the course desired
 4. Next to the course dropdown, select the assignments dropdown.
