@@ -15,7 +15,7 @@ Explains how students interact with the EduSense AI assistant after selecting an
 2. Press enter or click the send button to submit prompt to LLM
 3. After prompt is sent, assignment context will be added to the prompt to ensure responses are  context-aware.
 
-#Interpreting the Response
+# Interpreting the Response
 
 1. The LLM will respond with personalized, context-aware responses.
 2. Responses may contain questions, guided prompts, and suggestions.
