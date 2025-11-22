@@ -41,7 +41,7 @@ Explains how new users create an EduSense account.
     </td>
     <td style="width: 50%; text-align: left; padding: 0 0 0 10px;">
       <img src="https://github.com/user-attachments/assets/6cbd822d-45a2-4b31-b1e8-1c6a64f1d7c0" alt="Image 2" style="width: 100%; height: auto;">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Educator Dashboard</p>
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 3: Educator Dashboard</p>
     </td>
   </tr>
 </table>
