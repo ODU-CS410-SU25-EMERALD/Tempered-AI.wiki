@@ -1,4 +1,4 @@
-Author: H. Gill
+**Author(s):** H. Gill
 
 # Purpose of this page
 Explains how an educator creates a new assignment inside a course. <br> 
