@@ -1,7 +1,8 @@
 Author: H. Gill
 
 # Purpose of this page
-Describes how an Educator creates a new course in EduSense.
+Describes how an Educator creates a new course in EduSense. <br> 
+**Screenshots will be updated when GUI is finalized.**
 
 # Before You Begin
 1. Make sure you (Educator) are logged in to your account.
