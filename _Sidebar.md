@@ -74,18 +74,19 @@
  <h3><details>
    <summary><b>[[How to register a course | How-to-register-a-course]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-register-a-course#purpose-of-this-page)
+   *   [Before You Begin](How-to-register-a-course#before-you-begin)
+   *   [How to Register a Course](How-to-register-a-course#how-to-register-a-course)
+   *   [After You Register a Course](How-to-register-a-course#after-you-register-a-course)
+   *   [Need Help?](How-to-register-a-course#need-help)
  </details></h3>
  <h3><details>
    <summary><b>[[How to create an assignment | How-to-create-an-assignment]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-create-an-assignment#purpose-of-this-page)
+   *   [Before You Begin](How-to-create-an-assignment#before-you-begin)
+   *   [How to create an assignment](How-to-create-an-assignment#how-to-create-an-assignment)
+   *   [Need Help?](How-to-create-an-assignment#need-help)
  </details></h3>
  <h3><details>
    <summary><b>[[How to view a student's conversation with the AI | How-to-view-a-student's-conversation-with-the-AI]]</b></summary>   
@@ -119,6 +120,4 @@
  </details></h3>
  <h3><details>
    <summary><b>[[References | References]]</b></summary>   
-
-   *   [References](#References)
  </details></h3>
