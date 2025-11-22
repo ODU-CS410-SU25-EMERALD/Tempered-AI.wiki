@@ -3,8 +3,8 @@ Author: H. Gill, Christian Biehn
 Explains how new users create an EduSense account. 
  <br> 
 **Screenshots will be updated when GUI is finalized.**
-# Steps to register your account
 
+# Steps to register your account
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
