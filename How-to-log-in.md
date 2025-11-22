@@ -8,7 +8,7 @@ Shows how to log into EduSense.
 2. Have your ODU email and password ready.
 
 # How to Login
-<img width="399" height="580" align="right" alt="image" src="https://github.com/user-attachments/assets/721ffd65-8f3b-4980-bfdd-22eacf1621cb" />
+<img width="200" height="290" align="right" alt="image" src="https://github.com/user-attachments/assets/721ffd65-8f3b-4980-bfdd-22eacf1621cb" />
 
 1. Go to the EduSense login page.
 2. Choose **Student Login** or **Teacher Login**.
