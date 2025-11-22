@@ -2,7 +2,8 @@
 
 # Purpose of this Page
 
-**Explains how students interact with the EduSense AI assistant after selecting an assignment. Screenshots and interface details will need to be updated once the GUI is finalized.**
+Explains how students interact with the EduSense AI assistant after selecting an assignment. <br>
+**Screenshots and interface details will need to be updated once the GUI is finalized.**
 
 # Prerequisites 
  
