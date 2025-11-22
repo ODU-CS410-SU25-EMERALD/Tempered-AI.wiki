@@ -8,7 +8,7 @@
   </tr>
 </table>
 
-**Author(s):** Christian Biehn
+**Author:** Christian Biehn
 <br>
 <br>
 <br>
