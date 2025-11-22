@@ -1,7 +1,4 @@
-<br>
-<br>
-<br>
-
+# EduSense Wiki
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
@@ -12,6 +9,11 @@
 </table>
 
 **Author(s):** Christian Biehn
+<br>
+<br>
+<br>
+<br>
+
 
 # Introducing EduSense: Guiding AI Use in Education
 
