@@ -40,7 +40,7 @@ Shows how to log into EduSense.
 <br>
 <br>
 
-<img width="682.5" height="302.5" align="right" alt="image" src="https://github.com/user-attachments/assets/72340265-d771-414e-bbbf-4839ef115ce3" />
+<img width="607" height="269" align="right" alt="image" src="https://github.com/user-attachments/assets/72340265-d771-414e-bbbf-4839ef115ce3" />
 
 - Teachers will be redirected to the **Instructor Dashboard**.
 <br>
