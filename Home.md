@@ -8,6 +8,9 @@
 </table>
 
 **Author(s):** Christian Biehn
+<br>
+<br>
+<br>
 
 # Introducing EduSense: Guiding AI Use in Education
 
