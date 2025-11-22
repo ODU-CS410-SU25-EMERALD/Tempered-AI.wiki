@@ -5,21 +5,21 @@
  <h3><details>
    <summary><b>[[EduSense Wiki Home|Home]]</b></summary>
 
-   *   [Introducing EduSense: Guiding AI Use in Education](#introducing-edusense-guiding-ai-use-in-education)
-   *   [The Problem](#the-problem)
-   *   [The Solution: EduSense](#the-solution-edusense)
-   *   [For Students](#for-students)
-   *   [For Educators](#for-educators)
+   *   [Introducing EduSense: Guiding AI Use in Education](Home#introducing-edusense-guiding-ai-use-in-education)
+   *   [The Problem](Home#the-problem)
+   *   [The Solution: EduSense](Home#the-solution-edusense)
+   *   [For Students](Home#for-students)
+   *   [For Educators](Home#for-educators)
  </details></h3>
 
  <h3><details>
    <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>  
 
-   *   [Purpose of this Page](#purpose-of-this-page)
-   *   [Steps to register your account](#steps-to-register-your-account)
-   *   [Email Verification](#email-verification)
-   *   [After Registration](#after-registration)
-   *   [Having Trouble?](#having-trouble)
+   *   [Purpose of this Page](How-to-register-your-account#purpose-of-this-page)
+   *   [Steps to register your account](How-to-register-your-account#steps-to-register-your-account)
+   *   [Email Verification](How-to-register-your-account#email-verification)
+   *   [After Registration](How-to-register-your-account#after-registration)
+   *   [Having Trouble?](How-to-register-your-account#having-trouble)
  </details></h3>
 
  <h3><details>
