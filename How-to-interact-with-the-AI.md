@@ -26,10 +26,19 @@ Explains how students interact with the EduSense AI assistant after selecting an
 <br>
 
 # Interpreting the Response
+<table align="right" width="620">
+  <tr>
+    <td style="text-align: left;">
+      <img src="https://github.com/user-attachments/assets/94d1aa69-e2f6-4376-b4d1-71a21f84955d" alt="Image 1" width="607" height="269";">
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: AI Interaction</p>
+    </td>
+  </tr>
+</table>
 
 1. The LLM will respond with personalized, context-aware responses.
 2. Responses may contain questions, guided prompts, and suggestions.
 3. If the response seems unrelated, ensure the correct assignment is selected.
+<br>
 
 # Using Follow Up Questions
 
