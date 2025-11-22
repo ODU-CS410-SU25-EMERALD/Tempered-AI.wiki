@@ -1,4 +1,4 @@
-Author: H. Gill
+**Author(s):** H. Gill
 
 # Purpose of this page
 Describes how an Educator creates a new course in EduSense. <br> 
