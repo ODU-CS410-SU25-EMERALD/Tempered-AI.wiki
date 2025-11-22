@@ -24,7 +24,7 @@ Shows how to log into EduSense.
 
 
 # Once you Login
-<img width="682.5" height="302.5" align="right" alt="image" src="https://github.com/user-attachments/assets/6cbd822d-45a2-4b31-b1e8-1c6a64f1d7c0" />
+<img width="607" height="269" align="right" alt="image" src="https://github.com/user-attachments/assets/6cbd822d-45a2-4b31-b1e8-1c6a64f1d7c0" />
 
 - Students will be redirected to the **Student Dashboard**.
 <br>
