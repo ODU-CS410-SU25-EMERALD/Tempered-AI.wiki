@@ -15,10 +15,11 @@
  <h3><details>
    <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>  
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this Page](#purpose-of-this-page)
+   *   [Steps to register your account](#steps-to-register-your-account)
+   *   [Email Verification](#email-verification)
+   *   [After Registration](#after-registration)
+   *   [Having Trouble?](#having-trouble)
  </details></h3>
 
  <h3><details>
