@@ -53,18 +53,20 @@
  <h3><details>
    <summary><b>[[How to interact with the AI | How-to-interact-with-the-AI]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this Page](How-to-interact-with-the-AI#purpose-of-this-page)
+   *   [Prerequisites](How-to-interact-with-the-AI#prerequisites)
+   *   [Submitting a Question or Prompt](How-to-interact-with-the-AI#submitting-a-question-or-prompt)
+   *   [Interpreting the Response](How-to-interact-with-the-AI#interpreting-the-response)
+   *   [Using Follow Up Questions](How-to-interact-with-the-AI#using-follow-up-questions)
+   *   [Tips for Effective AI Interaction](How-to-interact-with-the-AI#tips-for-effective-ai-interaction)
  </details></h3>
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-load-a-prior-conversation-with-the-AI#purpose)
+   *   [Prerequisites](How-to-load-a-prior-conversation-with-the-AI#prerequisites)
+   *   [Accessing Past Conversations](How-to-load-a-prior-conversation-with-the-AI#accessing-past-conversations)
+   *   [Tips for Using Past Conversations](How-to-load-a-prior-conversation-with-the-AI#tips-for-using-past-conversations)
  </details></h3>
 
 
