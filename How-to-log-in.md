@@ -1,4 +1,4 @@
-Author: H. Gill, Christian Biehn
+**Authors:** H. Gill, Christian Biehn
 
 # Purpose of this page
 Shows how to log into EduSense.
