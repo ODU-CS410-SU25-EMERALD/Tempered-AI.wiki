@@ -1,4 +1,4 @@
-**Author:** C. Donahue
+**Author:** C. Donahue, Christian Biehn
 
 # Purpose of this Page
 
@@ -10,10 +10,25 @@ Explains how students interact with the EduSense AI assistant after selecting an
 2. Assignment must be selected
 
 # Submitting a Question or Prompt
+<table align="right" width="620">
+  <tr>
+    <td style="text-align: left;">
+      <img src="https://github.com/user-attachments/assets/ca9514f9-e1a6-4ee4-963a-cd91a9ca7e86" alt="Image 1" width="607" height="269";">
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Entering a Prompt</p>
+    </td>
+  </tr>
+</table>
 
 1. After selecting an assignment, there is a text entry box at the bottom of the page. Enter prompt in box.
 2. Press enter or click the send button to submit prompt to LLM
 3. After prompt is sent, assignment context will be added to the prompt to ensure responses are  context-aware.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # Interpreting the Response
 
