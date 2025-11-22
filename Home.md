@@ -6,11 +6,11 @@
     </td>
   </tr>
 </table>
-<br>
-<br>
-<br>
 
 **Author(s):** Christian Biehn
+<br>
+<br>
+<br>
 
 # Introducing EduSense: Guiding AI Use in Education
 
