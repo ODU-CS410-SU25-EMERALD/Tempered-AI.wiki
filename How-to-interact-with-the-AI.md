@@ -1,4 +1,4 @@
-**Author:** C. Donahue, Christian Biehn
+**Authors:** C. Donahue, Christian Biehn
 
 # Purpose of this Page
 
