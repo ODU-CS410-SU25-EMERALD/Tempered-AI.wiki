@@ -1,6 +1,8 @@
 Author: H. Gill, Christian Biehn
 # Purpose of this Page
 Explains how new users create an EduSense account. 
+ <br> 
+**Screenshots will be updated when GUI is finalized.**
 # Steps to register your account
 
 <table align="right" width="620">
