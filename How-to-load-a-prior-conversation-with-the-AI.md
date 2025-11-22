@@ -2,7 +2,8 @@
 
 # Purpose
 
-Explains how students can access past conversations with the LLM. Screenshots will be added once GUI is finalized.
+Explains how students can access past conversations with the LLM. <br> 
+**Screenshots will be updated when GUI is finalized.**
 
 # Prerequisites
 
