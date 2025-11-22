@@ -1,7 +1,8 @@
 Author: H. Gill
 
 # Purpose of this page
-Explains how an educator creates a new assignment inside a course.
+Explains how an educator creates a new assignment inside a course. <br> 
+**Screenshots will be updated when GUI is finalized.**
 
 # Before You Begin
 1. You must be logged in as an instructor.
