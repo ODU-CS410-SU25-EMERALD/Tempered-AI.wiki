@@ -57,6 +57,8 @@ Shows how to log into EduSense.
 <br>
 
 # Need Help?
+<img width="607" height="269" align="right" alt="image" src="https://github.com/user-attachments/assets/fa2f109c-73e9-4c5b-81d4-69efc74264c4" />
+
 - Click **Forgot Password** if you can’t log in.
 - Make sure your email and password are correct.
 
