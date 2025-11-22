@@ -39,6 +39,9 @@ Explains how students interact with the EduSense AI assistant after selecting an
 2. Responses may contain questions, guided prompts, and suggestions.
 3. If the response seems unrelated, ensure the correct assignment is selected.
 <br>
+<br>
+<br>
+<br>
 
 # Using Follow Up Questions
 
