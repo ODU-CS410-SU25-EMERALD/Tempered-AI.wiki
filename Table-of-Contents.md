@@ -1,5 +1,5 @@
 # Table of Contents
-
+**Author(s):** Christian Biehn
 
 <h2>General</h2>
  <h3><details>
@@ -15,27 +15,29 @@
  <h3><details>
    <summary><b>[[How to register your account | How-to-register-your-account]]</b></summary>  
 
-<!--
-   *   [Section 1](How-to-register-your-account#section-1)
-       *   [Section 1.1](How-to-register-your-account#section-1.1)
--->
+   *   [Purpose of this Page](How-to-register-your-account#purpose-of-this-page)
+   *   [Steps to register your account](How-to-register-your-account#steps-to-register-your-account)
+   *   [Email Verification](How-to-register-your-account#email-verification)
+   *   [After Registration](How-to-register-your-account#after-registration)
+   *   [Having Trouble?](How-to-register-your-account#having-trouble)
  </details></h3>
 
  <h3><details>
    <summary><b>[[How to log in | How-to-log-in]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-log-in#section-1)
-       *   [Section 1.1](How-to-log-in#section-1.1)
--->
+   *   [Purpose of this page](How-to-log-in#purpose-of-this-page)
+   *   [Before You Begin](How-to-log-in#before-you-begin)
+   *   [How to Login](How-to-log-in#how-to-login)
+   *   [Once you Login](How-to-log-in#once-you-login)
+   *   [Need Help?](How-to-log-in#need-help)
  </details></h3>
 
  <h3><details>
    <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>   
 
 <!--
-   *   [Section 1](How-to-upload-a-file#section-1)
-       *   [Section 1.1](How-to-upload-a-file#section-1.1)
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
 -->
  </details></h3>
 
@@ -44,26 +46,27 @@
  <h3><details>
    <summary><b>[[How to select an assignment to work on | How-to-select-an-assignment-to-work-on]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-select-an-assignment-to-work-on#section-1)
-       *   [Section 1.1](How-to-select-an-assignment-to-work-on#section-1.1)
--->
+   *   [Purpose of this page](How-to-select-an-assignment-to-work-on#purpose-of-this-page)
+   *   [Navigating to the student dashboard](How-to-select-an-assignment-to-work-on#navigating-to-the-student-dashboard)
+   *   [What selecting an assignment does](How-to-select-an-assignment-to-work-on#what-selecting-an-assignment-does)
  </details></h3>
  <h3><details>
    <summary><b>[[How to interact with the AI | How-to-interact-with-the-AI]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-interact-with-the-AI#section-1)
-       *   [Section 1.1](How-to-interact-with-the-AI#section-1.1)
--->
+   *   [Purpose of this Page](How-to-interact-with-the-AI#purpose-of-this-page)
+   *   [Prerequisites](How-to-interact-with-the-AI#prerequisites)
+   *   [Submitting a Question or Prompt](How-to-interact-with-the-AI#submitting-a-question-or-prompt)
+   *   [Interpreting the Response](How-to-interact-with-the-AI#interpreting-the-response)
+   *   [Using Follow Up Questions](How-to-interact-with-the-AI#using-follow-up-questions)
+   *   [Tips for Effective AI Interaction](How-to-interact-with-the-AI#tips-for-effective-ai-interaction)
  </details></h3>
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-load-a-prior-conversation-with-the-AI#section-1)
-       *   [Section 1.1](How-to-load-a-prior-conversation-with-the-AI#section-1.1)
--->
+   *   [Purpose](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-load-a-prior-conversation-with-the-AI#purpose)
+   *   [Prerequisites](How-to-load-a-prior-conversation-with-the-AI#prerequisites)
+   *   [Accessing Past Conversations](How-to-load-a-prior-conversation-with-the-AI#accessing-past-conversations)
+   *   [Tips for Using Past Conversations](How-to-load-a-prior-conversation-with-the-AI#tips-for-using-past-conversations)
  </details></h3>
 
 
@@ -71,33 +74,34 @@
  <h3><details>
    <summary><b>[[How to register a course | How-to-register-a-course]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-register-a-course#section-1)
-       *   [Section 1.1](How-to-register-a-course#section-1.1)
--->
+   *   [Purpose of this page](How-to-register-a-course#purpose-of-this-page)
+   *   [Before You Begin](How-to-register-a-course#before-you-begin)
+   *   [How to Register a Course](How-to-register-a-course#how-to-register-a-course)
+   *   [After You Register a Course](How-to-register-a-course#after-you-register-a-course)
+   *   [Need Help?](How-to-register-a-course#need-help)
  </details></h3>
  <h3><details>
    <summary><b>[[How to create an assignment | How-to-create-an-assignment]]</b></summary>   
 
-<!--
-   *   [Section 1](How-to-create-an-assignment#section-1)
-       *   [Section 1.1](How-to-create-an-assignment#section-1.1)
--->
+   *   [Purpose of this page](How-to-create-an-assignment#purpose-of-this-page)
+   *   [Before You Begin](How-to-create-an-assignment#before-you-begin)
+   *   [How to create an assignment](How-to-create-an-assignment#how-to-create-an-assignment)
+   *   [Need Help?](How-to-create-an-assignment#need-help)
  </details></h3>
  <h3><details>
    <summary><b>[[How to view a student's conversation with the AI | How-to-view-a-student's-conversation-with-the-AI]]</b></summary>   
 
 <!--
-   *   [Section 1](How-to-view-a-student's-conversation-with-the-AI#section-1)
-       *   [Section 1.1](How-to-view-a-student's-conversation-with-the-AI#section-1.1)
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
 -->
  </details></h3>
  <h3><details>
    <summary><b>[[How to utilize the analytics page | How-to-utilize-the-analytics-page]]</b></summary>   
 
 <!--
-   *   [Section 1](How-to-utilize-the-analytics-page#section-1)
-       *   [Section 1.1](How-to-utilize-the-analytics-page#section-1.1)
+   *   [Section 1](#section-1)
+       *   [Section 1.1](#section-1.1)
 -->
  </details></h3>
 
@@ -116,6 +120,4 @@
  </details></h3>
  <h3><details>
    <summary><b>[[References | References]]</b></summary>   
-
-   *   [References](References#References)
  </details></h3>
