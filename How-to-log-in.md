@@ -1,4 +1,4 @@
-Author: H. Gill
+Author: H. Gill, Christian Biehn
 
 # Purpose of this page
 Shows how to log into EduSense.
@@ -18,9 +18,43 @@ Shows how to log into EduSense.
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+
+
 # Once you Login
+<img width="682.5" height="302.5" align="right" alt="image" src="https://github.com/user-attachments/assets/6cbd822d-45a2-4b31-b1e8-1c6a64f1d7c0" />
+
 - Students will be redirected to the **Student Dashboard**.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<img width="682.5" height="302.5" align="right" alt="image" src="https://github.com/user-attachments/assets/72340265-d771-414e-bbbf-4839ef115ce3" />
+
 - Teachers will be redirected to the **Instructor Dashboard**.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # Need Help?
 - Click **Forgot Password** if you can’t log in.
