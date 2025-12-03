@@ -30,7 +30,7 @@ The analytics page displays various course performance metrics, including the as
   <tr>
     <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/d6d451df-29f9-4361-b36f-58dd1571c2e1" alt="Image 1" width="1214" height="538";">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Analytics Page</p>
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: Analytics Page</p>
     </td>
   </tr>
 </table>
