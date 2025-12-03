@@ -1,5 +1,5 @@
 # Table of Contents
-**Author:** Christian Biehn
+**Author:** Christian Biehn, Cody Donahue
 
 <h2>General</h2>
  <h3><details>
