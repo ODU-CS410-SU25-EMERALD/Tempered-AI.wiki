@@ -1,6 +1,7 @@
 Authors: H. Gill, Z.Gebreyohannes
 # Purpose of this Page
 Explains how Students and Teachers can upload files in EduSense.
+<br>
 
 <table align="right" width="620">
   <tr>
@@ -56,5 +57,13 @@ Once you are on the assignment creation screen:
     </td>
   </tr>
 </table>
+
+# Need Help?
+
+- Make sure you selected the correct course and assignment.
+- Confirm your file is supported (PDF, DOCX, PNG, JPG).
+- Refresh the dashboard if the file does not appear.
+- Students must upload files inside an active assignment.
+- Teachers must attach files while creating an assignment.
 
 
