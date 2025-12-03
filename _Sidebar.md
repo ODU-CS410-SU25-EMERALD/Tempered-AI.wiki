@@ -118,10 +118,9 @@
  <h3><details>
    <summary><b>[[How to utilize the analytics page | How-to-utilize-the-analytics-page]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-utilize-the-analytics-page#purpose-of-this-page)
+   *   [How to Access the Analytics Page](How-to-utilize-the-analytics-page#how-to-access-the-analytics-page)
+   *   [How to Use the Analytics Page](How-to-utilize-the-analytics-page#how-to-use-the-analytics-page)
  </details></h3>
 
 
