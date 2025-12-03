@@ -16,7 +16,7 @@ Explains how to utilize the analytics page.
 1. Log in as **Teacher** on the login page.
 2. Select the **Analytics** tab on the teacher dashboard.
 
-# The Analytics Page
+# How to Use the Analytics Page
 Explains how to utilize the analytics page. 
 
 <table align="center" width="620">
