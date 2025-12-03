@@ -11,18 +11,9 @@ Describes the steps for a student to view an assignment. <br>
 3. Select the course desired
 4. Next to the course dropdown, select the assignments dropdown.
 5. Select the assignment desired.
-<table>
-  <tr>
-    <td style="width: 50%; text-align: left; padding: 0 10px 0 0;">
-      <img src="https://github.com/user-attachments/assets/d05b0822-ba7b-4074-85ab-cd3d1fb5de06" alt="Image 1" style="width: 100%; height: auto;">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Selecting a Course</p>
-    </td>
-    <td style="width: 50%; text-align: left; padding: 0 0 0 10px;">
-      <img src="https://github.com/user-attachments/assets/279bd034-f8c1-422f-ace4-580c05d97e7b" alt="Image 2" style="width: 100%; height: auto;">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: Selecting an Assignment</p>
-    </td>
-  </tr>
-</table>
+
+<img width="2322" height="1173" alt="Screenshot 2025-12-02 172746" src="https://github.com/user-attachments/assets/3b795c6b-197d-4ed5-9279-7ccec6644f19" />
+>
 
 # What selecting an assignment does
 
