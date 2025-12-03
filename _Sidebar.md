@@ -69,6 +69,13 @@
    *   [Tips for Using Past Conversations](How-to-Create-a-New-Chat#tips-for-using-past-conversations)
  </details></h3>
 
+<h3><details>
+    <summary><b>[[Deleting a Chat | Deleting-a-Chat]]</b></summary>   
+
+   *   [Purpose](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/Deleting-a-Chat#purpose)
+   *   [Prerequisites](Deleting-a-Chat#prerequisites)
+   *   [Deleting Past Conversations](Deleting-a-Chat#Deleting-Past-Conversations)
+ </details></h3>
 
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
