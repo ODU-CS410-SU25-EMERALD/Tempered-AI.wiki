@@ -4,7 +4,7 @@
   <tr>
     <td style="text-align: left;">
       <img src="https://github.com/user-attachments/assets/120b4ce7-c905-4dd7-9b3c-b48fa4d189ab" 
-           alt="Assignment Mode Tab" width="407" height="269">
+           alt="Assignment Mode Tab" width="507" height="340">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
         Figure 1: Assignment Mode Tab
       </p>
@@ -15,7 +15,7 @@
   <tr>
     <td style="text-align: left; padding-top: 15px;">
       <img src="https://github.com/user-attachments/assets/d88213b8-6bd7-4fe5-9157-1bc17d3faf04" 
-           alt="Select Course" width="407" height="269">
+           alt="Select Course" width="507" height="355">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
         Figure 2: Selecting a Course
       </p>
@@ -26,20 +26,9 @@
   <tr>
     <td style="text-align: left; padding-top: 15px;">
       <img src="https://github.com/user-attachments/assets/82897e6e-8af3-4e04-a7b6-63b78b9b6ec5"
-           alt="Assignment Title Entry" width="407" height="269">
+           alt="Assignment Title Entry" width="507" height="355">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
         Figure 3: Assignment Title, Due Date, LLM Model
-      </p>
-    </td>
-  </tr>
-
-  <!-- FIGURE 4 -->
-  <tr>
-    <td style="text-align: left; padding-top: 15px;">
-      <img src="https://github.com/user-attachments/assets/90b399a0-1a03-40b5-9f09-fcd7a77d4681"
-           alt="File Upload and Create Assignment" width="507" height="269">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
-        Figure 4: File Upload & Create Assignment
       </p>
     </td>
   </tr>
@@ -70,7 +59,7 @@ When you open the Instructor Dashboard, select **Assignment Mode**.
 
 5. Choose the **LLM Model** difficulty from dropdown.
 
-6. Upload a file by clicking **Choose file No file chosen**.
+6. Upload a file. [How to upload a file](url)
 
 7. Click **Create Assignment**.
 
