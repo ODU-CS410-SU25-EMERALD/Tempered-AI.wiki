@@ -12,7 +12,7 @@ Describes the steps for a student to view an assignment. <br>
 4. Next to the course dropdown, select the assignments dropdown.
 5. Select the assignment desired.
 
-<img width="2322" height="1173" alt="Screenshot 2025-12-02 172746" src="https://github.com/user-attachments/assets/3b795c6b-197d-4ed5-9279-7ccec6644f19" />
+<img width="1161" height="586" alt="Screenshot 2025-12-02 172746" src="https://github.com/user-attachments/assets/3b795c6b-197d-4ed5-9279-7ccec6644f19" />
 >
 
 # What selecting an assignment does
