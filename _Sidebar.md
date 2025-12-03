@@ -36,7 +36,9 @@
    <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>   
 
    *   [Purpose of this Page](How-to-upload-a-file#purpose-of-this-page)
+   *   [Before You Begin (Teachers)](How-to-upload-a-file#before-you-begin-teachers)
    *   [How Teachers Upload a File](How-to-upload-a-file#how-teachers-upload-a-file)
+   *   [Before You Begin (Students)](How-to-upload-a-file#before-you-begin-students)
    *   [How Students Upload a File](How-to-upload-a-file#how-students-upload-a-file)
  </details></h3>
 
