@@ -24,13 +24,13 @@ Explains how to utilize the analytics page.
 
 
 # How to Use the Analytics Page
-The analytics page displays various course performance metrics, including the assignment completion percentage, the per question performance, the student progress for the entire class, as well as how all students mastered each topic.
+The analytics page displays various course performance metrics, including the assignment completion percentage, the per question performance, the student progress for the entire class, as well as how students mastered each of the topics.
 
 <table align="center" width="620">
   <tr>
     <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/d6d451df-29f9-4361-b36f-58dd1571c2e1" alt="Image 1" width="1214" height="538";">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: Analytics Page</p>
+      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: Analytics Page Mockup</p>
     </td>
   </tr>
 </table>
