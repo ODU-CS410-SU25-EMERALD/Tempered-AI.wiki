@@ -36,7 +36,7 @@ Shows how to log into EduSense.
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
-      <img src="https://github.com/user-attachments/assets/6cbd822d-45a2-4b31-b1e8-1c6a64f1d7c0" alt="Image 1" width="607" height="269";">
+      <img src="https://github.com/user-attachments/assets/2b037338-c4be-4ab6-9c80-b41474fd6ecc" alt="Image 1" width="607" height="269";">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 2: Student Dashboard</p>
     </td>
   </tr>
@@ -59,7 +59,7 @@ Shows how to log into EduSense.
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
-      <img src="https://github.com/user-attachments/assets/72340265-d771-414e-bbbf-4839ef115ce3" alt="Image 1" width="607" height="269";">
+      <img src="https://github.com/user-attachments/assets/eb0f8a35-8862-4839-8d9e-e1f20f36842f" alt="Image 1" width="607" height="269";">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 3: Educator Dashboard</p>
     </td>
   </tr>
