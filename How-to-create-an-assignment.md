@@ -40,10 +40,14 @@
 # Purpose of this page
 Explains how an educator creates a new assignment inside a course. <br> 
 
+<br> 
+
 # Before You Begin
 1. You must be logged in as an instructor. Check out [How to log in](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in)
 
 2. You must have at least one course created. Check out [(How to register a course)](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-register-a-course)
+
+<br> 
 
 # How to create an assignment
 
