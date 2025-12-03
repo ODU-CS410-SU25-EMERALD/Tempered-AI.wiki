@@ -69,6 +69,8 @@
    *   [Tips for Using Past Conversations](How-to-Create-a-New-Chat#tips-for-using-past-conversations)
  </details></h3>
 
+
+<!--
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
 
@@ -77,6 +79,7 @@
    *   [Accessing Past Conversations](How-to-load-a-prior-conversation-with-the-AI#accessing-past-conversations)
    *   [Tips for Using Past Conversations](How-to-load-a-prior-conversation-with-the-AI#tips-for-using-past-conversations)
  </details></h3>
+-->
 
 
 <h2>Educators</h2>
