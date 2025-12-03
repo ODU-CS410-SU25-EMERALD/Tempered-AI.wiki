@@ -15,7 +15,7 @@ Explains how students can delete past conversations with the LLM. <br>
 
 # Prerequisites
 
-1. Student must be logged in
+1. Student must be logged in (see wiki [[How to log in | How-to-log-in]])
 2. Student must have at least one prior conversation
 
 # Deleting Past Conversations
