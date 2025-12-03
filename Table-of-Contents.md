@@ -35,10 +35,9 @@
  <h3><details>
    <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this Page](How-to-upload-a-file#purpose-of-this-page)
+   *   [How Teachers Upload a File](How-to-upload-a-file#how-teachers-upload-a-file)
+   *   [How Students Upload a File](How-to-upload-a-file#how-students-upload-a-file)
  </details></h3>
 
 
@@ -60,6 +59,23 @@
    *   [Using Follow Up Questions](How-to-interact-with-the-AI#using-follow-up-questions)
    *   [Tips for Effective AI Interaction](How-to-interact-with-the-AI#tips-for-effective-ai-interaction)
  </details></h3>
+<h3><details>
+    <summary><b>[[How to Create a New Chat | How-to-Create-a-New-Chat]]</b></summary>   
+
+   *   [Purpose](How-to-Create-a-New-Chat#purpose-of-this-page)
+   *   [Prerequisites](How-to-Create-a-New-Chat#prerequisites)
+   *   [Creating a new chat](How-to-Create-a-New-Chat#creating-a-new-chat)
+   *   [When to Create a New Chat](How-to-Create-a-New-Chat#when-to-create-a-new-chat)
+ </details></h3>
+
+<h3><details>
+    <summary><b>[[Deleting a Chat | Deleting-a-Chat]]</b></summary>   
+
+   *   [Purpose](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/Deleting-a-Chat#purpose)
+   *   [Prerequisites](Deleting-a-Chat#prerequisites)
+   *   [Deleting Past Conversations](Deleting-a-Chat#Deleting-Past-Conversations)
+ </details></h3>
+
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
 
@@ -88,21 +104,22 @@
    *   [How to create an assignment](How-to-create-an-assignment#how-to-create-an-assignment)
    *   [Need Help?](How-to-create-an-assignment#need-help)
  </details></h3>
+
+<!--
  <h3><details>
    <summary><b>[[How to view a student's conversation with the AI | How-to-view-a-student's-conversation-with-the-AI]]</b></summary>   
 
-<!--
    *   [Section 1](#section-1)
        *   [Section 1.1](#section-1.1)
--->
  </details></h3>
+-->
+
  <h3><details>
    <summary><b>[[How to utilize the analytics page | How-to-utilize-the-analytics-page]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this page](How-to-utilize-the-analytics-page#purpose-of-this-page)
+   *   [How to Access the Analytics Page](How-to-utilize-the-analytics-page#how-to-access-the-analytics-page)
+   *   [How to Use the Analytics Page](How-to-utilize-the-analytics-page#how-to-use-the-analytics-page)
  </details></h3>
 
 
