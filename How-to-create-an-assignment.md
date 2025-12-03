@@ -59,7 +59,7 @@ When you open the Instructor Dashboard, select **Assignment Mode**.
 
 5. Choose the **LLM Model** difficulty from dropdown.
 
-6. Upload a file. [How to upload a file](url)
+6. Upload a file. [How to upload a file](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-upload-a-file)
 
 7. Click **Create Assignment**.
 
