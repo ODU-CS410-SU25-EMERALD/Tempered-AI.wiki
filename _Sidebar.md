@@ -70,7 +70,6 @@
  </details></h3>
 
 
-<!--
 <h3><details>
     <summary><b>[[How to load a prior conversation with the AI | How-to-load-a-prior-conversation-with-the-AI]]</b></summary>   
 
@@ -79,7 +78,6 @@
    *   [Accessing Past Conversations](How-to-load-a-prior-conversation-with-the-AI#accessing-past-conversations)
    *   [Tips for Using Past Conversations](How-to-load-a-prior-conversation-with-the-AI#tips-for-using-past-conversations)
  </details></h3>
--->
 
 
 <h2>Educators</h2>
@@ -100,14 +98,16 @@
    *   [How to create an assignment](How-to-create-an-assignment#how-to-create-an-assignment)
    *   [Need Help?](How-to-create-an-assignment#need-help)
  </details></h3>
+
+<!--
  <h3><details>
    <summary><b>[[How to view a student's conversation with the AI | How-to-view-a-student's-conversation-with-the-AI]]</b></summary>   
 
-<!--
    *   [Section 1](#section-1)
        *   [Section 1.1](#section-1.1)
--->
  </details></h3>
+-->
+
  <h3><details>
    <summary><b>[[How to utilize the analytics page | How-to-utilize-the-analytics-page]]</b></summary>   
 
