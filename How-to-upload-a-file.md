@@ -1,19 +1,18 @@
+Authors: H. Gill z.Gebreyohannes
+# Purpose of this Page
+Explains how Students and Teachers can upload files in EduSense.
+
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
       <img src="https://github.com/user-attachments/assets/13ae360f-f9df-4713-96e9-e7523cb32d82"
            alt="Teacher File Upload" width="407" height="369">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
+      <p style="font-size: 0.9em; margin-top: -35px; color: #555;">
         Figure 1: Teacher File Upload
       </p>
     </td>
   </tr>
 </table>
-
-Authors: H. Gill z.Gebreyohannes
-# Purpose of this Page
-Explains how Students and Teachers can upload files in EduSense.
-<br>
 
 # Before You Begin (Teachers)
 - You must be logged in as an Instructor.  
@@ -34,20 +33,6 @@ Once you are on the assignment creation screen:
 3. Click **Create Assignment** to attach the file.
 <br>
 
-
-<table align="right" width="620">
-  <tr>
-    <td style="text-align: left;">
-      <img src="https://github.com/user-attachments/assets/13ae360f-f9df-4713-96e9-e7523cb32d82"
-           alt="Teacher File Upload" width="607" height="569">
-      <p style="font-size: 0.9em; margin-top: 5px; color: #555;">
-        Figure 1: Teacher File Upload
-      </p>
-    </td>
-  </tr>
-</table>
-
-
 # Before You Begin (Students)
 - You must be logged in as a Student.  
   See [How to log in](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-log-in).
@@ -59,5 +44,17 @@ Once you are on the assignment creation screen:
 2. Choose your file.
 3. (Optional) Type a question for the AI.
 4. Click **Send**.
-<br>
+
+<table align="center">
+  <tr>
+    <td style="text-align:center;">
+      <img src="https://github.com/user-attachments/assets/c327ec79-604e-4b5e-9d51-c6f2d2c21152"
+           alt="Teacher File Upload" style="width:90%; height:auto;">
+      <p style="font-size:0.9em; margin-top:5px; color:#555;">
+        Figure 2: Student File Upload
+      </p>
+    </td>
+  </tr>
+</table>
+
 
