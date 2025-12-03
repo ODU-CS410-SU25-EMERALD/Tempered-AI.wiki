@@ -64,6 +64,7 @@ When you open the Instructor Dashboard, select **Assignment Mode**.
 7. Click **Create Assignment**.
 
 <br>
+
 # Need Help?
 - If the assignment does not show up, refresh the page.
 - Check that the **Assignment Title** is unique within the course.
