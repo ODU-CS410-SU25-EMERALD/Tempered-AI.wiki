@@ -56,6 +56,7 @@
    *   [Purpose of this Page](How-to-interact-with-the-AI#purpose-of-this-page)
    *   [Prerequisites](How-to-interact-with-the-AI#prerequisites)
    *   [Submitting a Question or Prompt](How-to-interact-with-the-AI#submitting-a-question-or-prompt)
+   *   [Create a New Chat](How-to-interact-with-the-AI#create-a-new-chat)
    *   [Interpreting the Response](How-to-interact-with-the-AI#interpreting-the-response)
    *   [Using Follow Up Questions](How-to-interact-with-the-AI#using-follow-up-questions)
    *   [Tips for Effective AI Interaction](How-to-interact-with-the-AI#tips-for-effective-ai-interaction)
