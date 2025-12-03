@@ -8,7 +8,7 @@ Explains how new users create an EduSense account.
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
-      <img src="https://github.com/user-attachments/assets/6ef74fbc-6f3f-4c2a-9d18-e851f2c786ff" alt="Image 1" width="607" height="269";">
+      <img src="https://github.com/user-attachments/assets/45aac909-ad53-44b9-9444-c2a98cbcba72" alt="Image 1" width="607" height="269";">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Login Page</p>
     </td>
   </tr>
