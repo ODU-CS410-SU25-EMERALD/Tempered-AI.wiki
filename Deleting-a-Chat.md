@@ -8,6 +8,7 @@
     </td>
   </tr>
 </table>
+
 # Purpose
 
 Explains how students can delete past conversations with the LLM. <br> 
