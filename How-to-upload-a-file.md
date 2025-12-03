@@ -14,6 +14,7 @@ Explains how students and teachers can upload files in EduSense
 8. Select a file  
 9. Click **Create Assignment**  
 10. A confirmation message will appear  
+
 <br>
 
 # **How Students Upload a File**
