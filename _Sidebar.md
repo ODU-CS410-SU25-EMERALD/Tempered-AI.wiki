@@ -35,10 +35,9 @@
  <h3><details>
    <summary><b>[[How to upload a file | How-to-upload-a-file]]</b></summary>   
 
-<!--
-   *   [Section 1](#section-1)
-       *   [Section 1.1](#section-1.1)
--->
+   *   [Purpose of this Page](How-to-upload-a-file#purpose-of-this-page)
+   *   [How Teachers Upload a File](How-to-upload-a-file#how-teachers-upload-a-file)
+   *   [How Students Upload a File](How-to-upload-a-file#how-students-upload-a-file)
  </details></h3>
 
 
@@ -63,10 +62,10 @@
 <h3><details>
     <summary><b>[[How to Create a New Chat | How-to-Create-a-New-Chat]]</b></summary>   
 
-   *   [Purpose](https://github.com/ODU-CS410-SU25-EMERALD/Tempered-AI/wiki/How-to-Create-a-New-Chat#purpose)
+   *   [Purpose](How-to-Create-a-New-Chat#purpose-of-this-page)
    *   [Prerequisites](How-to-Create-a-New-Chat#prerequisites)
-   *   [Accessing Past Conversations](How-to-Create-a-New-Chat#accessing-past-conversations)
-   *   [Tips for Using Past Conversations](How-to-Create-a-New-Chat#tips-for-using-past-conversations)
+   *   [Creating a new chat](How-to-Create-a-New-Chat#creating-a-new-chat)
+   *   [When to Create a New Chat](How-to-Create-a-New-Chat#when-to-create-a-new-chat)
  </details></h3>
 
 <h3><details>
