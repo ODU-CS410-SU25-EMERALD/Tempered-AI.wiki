@@ -1,4 +1,4 @@
-Authors: H. Gill z.Gebreyohannes
+Authors: H. Gill, Z.Gebreyohannes
 # Purpose of this Page
 Explains how Students and Teachers can upload files in EduSense.
 
