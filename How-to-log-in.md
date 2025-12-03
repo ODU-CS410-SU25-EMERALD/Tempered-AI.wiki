@@ -3,7 +3,6 @@
 # Purpose of this page
 Shows how to log into EduSense.
  <br> 
-**Screenshots will be updated when GUI is finalized.**
 
 # Before You Begin
 1. You need an EduSense account.
