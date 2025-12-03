@@ -3,7 +3,6 @@
 # Purpose
 
 Explains how students can access past conversations with the LLM. <br> 
-**Screenshots will be updated when GUI is finalized.**
 
 # Prerequisites
 
@@ -14,7 +13,7 @@ Explains how students can access past conversations with the LLM. <br>
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
-      <img src="https://github.com/user-attachments/assets/8c79b09f-23b1-41c6-a689-646c44ccd2eb" alt="Image 1" width="607" height="269";">
+      <img src="https://github.com/user-attachments/assets/ca705b15-ee17-423d-abba-3cbdd383fd49" alt="Image 1" width="607" height="269";">
       <p style="font-size: 0.9em; margin-top: 5px; color: #555;">Figure 1: Selecting a Prior Conversation</p>
     </td>
   </tr>
