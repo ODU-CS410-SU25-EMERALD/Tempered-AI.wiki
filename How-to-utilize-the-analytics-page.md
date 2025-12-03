@@ -15,6 +15,13 @@ Explains how to utilize the analytics page.
 
 1. Log in as **Teacher** on the login page.
 2. Select the **Analytics** tab on the teacher dashboard.
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+
 
 # How to Use the Analytics Page
 The analytics page displays various course performance metrics, including the assignment completion percentage, the per question performance, the student progress for the entire class, as well as how all students mastered each topic.
