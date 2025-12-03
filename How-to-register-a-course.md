@@ -4,10 +4,6 @@
 # Purpose of this page
 Describes how an Educator creates a new course in EduSense. <br> 
 
-# Before You Begin
-1. Make sure you (Educator) are logged in to your account (see wiki [[How to log in | How-to-log-in]]).
-2. Make sure you (Educator) have an active instructor account.
-
 <table align="right" width="620">
   <tr>
     <td style="text-align: left;">
@@ -18,6 +14,11 @@ Describes how an Educator creates a new course in EduSense. <br>
     </td>
   </tr>
 </table> 
+
+# Before You Begin
+1. Make sure you (Educator) are logged in to your account (see wiki [[How to log in | How-to-log-in]]).
+2. Make sure you (Educator) have an active instructor account.
+
 # How to Register a Course
 
 1. Click Course mode
